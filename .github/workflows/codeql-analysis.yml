@@ -29,7 +29,7 @@ permissions:
 jobs:
   diagnostics:
     name: Run Diagnostics
-    uses: felddy/reusable-workflows/.github/workflows/diagnostics.yml@3f0cd962bbb23cb0687b44a0c406cada0f08200e # tag=v6.1.0
+    uses: felddy/reusable-workflows/.github/workflows/diagnostics.yml@01db8816aba39ab42ca9abfbc1dbc022af6b2b63 # tag=v6.1.1
   analyze:
     name: Analyze
     # CodeQL result upload requires code scanning, which needs GitHub Advanced
@@ -84,7 +84,7 @@ jobs:
 
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # tag=v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # tag=v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
