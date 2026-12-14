@@ -63,9 +63,3 @@ updates:
       - "bot :robot:"
       - "dependencies :game_die:"
 
-  # Suppress uv auto-detection — no uv manifest in this repo.
-  - package-ecosystem: uv
-    directory: /
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 0
