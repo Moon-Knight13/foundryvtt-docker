@@ -29,7 +29,7 @@ permissions:
 jobs:
   diagnostics:
     name: Run Diagnostics
-    uses: felddy/reusable-workflows/.github/workflows/diagnostics.yml@9798389b0b67ca4b6b266941aec334bdbf8d0bcf # tag=v8.2.3
+    uses: felddy/reusable-workflows/.github/workflows/diagnostics.yml@8ec3136265f39bacfe7d1a5c69187904f8a3626f # tag=v8.2.4
   analyze:
     name: Analyze
     # CodeQL result upload requires code scanning, which needs GitHub Advanced
